@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Docs: link to the documentation at the top of the README
 - Added ground polygon to top layer (0b79db4)
 - Enlarged component marking sizes (4847f5d)
 - Updated license and readme (bb4609f)
